@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="shortcut icon" href="./images/pokeball.jpg" type="image/x-icon">
+  <title>Batalha Final - Mimikyu vs Gengar</title>
+  <link rel="stylesheet" href="mimikyu_jogo.css">
+</head>
+<body>
+  <div id="battle-container">
+    <canvas id="battle-canvas"></canvas>
+    <div id="ui">
+      <div id="mimikyu-info">
+        <h2>Mimikyu</h2>
+        <div class="hp-bar"><div id="mimikyu-hp" class="fill"></div></div>
+      </div>
+      <div id="gengar-info">
+        <h2>Gengar</h2>
+        <div class="hp-bar"><div id="gengar-hp" class="fill"></div></div>
+      </div>
+      <div id="attack-options">
+        <button onclick="chooseAttack('Sombras Ocultas')">Sombras Ocultas</button>
+        <button onclick="chooseAttack('Raiva Ilusória')">Raiva Ilusória</button>
+      </div>
+    </div>
+  </div>
+  <script src="mimikyu_jogo.js"></script>
+</body>
+</html>

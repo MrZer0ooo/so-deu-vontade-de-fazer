@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <link rel="stylesheet" href="src/css/estilosaladocodigo.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <link rel="shortcut icon" href="./src/imagens/cadeadotrancado.png" type="image/x-icon">
+    <title>Sala do código</title>
+  </head>
+  <body>
+    <div class="theme">
+      <label class="switch">
+        <input type="checkbox" onclick="switchTheme()" />
+        <span class="slider"></span>
+      </label>
+    </div>
+    <div class="login-box">
+      <h1>DIGITE AQUI SEU CÓDIGO DE ACESSO:</h1>
+      <form>
+        <input type="password" placeholder="Senha" id="senha" />
+        <button
+          type="submit"
+          id="login-button"
+          onclick="validacaoUsuario(); return false"
+        >
+          Entrar
+        </button>
+      </form>
+    </div>
+  </body>
+
+  <script src="src/js/scriptsaladocodigo.js"></script>
+</html>

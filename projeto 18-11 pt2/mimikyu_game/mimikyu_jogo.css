@@ -1,0 +1,77 @@
+:root {
+  --bg-purple: #3a0057;
+  --mist-color: rgba(255,255,255,0.1);
+  --mimikyu-yellow: #e2c68c;
+  --gengar-purple: #7e3b8a;
+  --hp-green: #3cc93c;
+  --hp-red: #c93c3c;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(180deg, var(--bg-purple), #000);
+}
+
+#battle-container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#battle-canvas {
+  background: radial-gradient(circle, var(--bg-purple), #000);
+  filter: blur(0.5px);
+  width: 100%;
+  height: 100%;
+}
+
+.hp-bar {
+  width: 150px;
+  height: 15px;
+  background: var(--hp-red);
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 4px 0;
+}
+
+.fill {
+  height: 100%;
+  width: 100%;
+  background: var(--hp-green);
+  transition: width 0.3s ease;
+}
+
+#ui {
+  position: absolute;
+  bottom: 5%;
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+  color: white;
+}
+
+#attack-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#attack-options button {
+  background: var(--gengar-purple);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#attack-options button:hover {
+  background: var(--mimikyu-yellow);
+  color: black;
+}
